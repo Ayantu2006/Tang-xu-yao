@@ -202,7 +202,7 @@ AUTHOR INFORMATION
 </p>
 
 
-👤 Information	📌 Details
+Information	 Details
 Name	唐旭尧
 Student ID	2515250153
 Major	Computer Science
@@ -210,5 +210,5 @@ Group	Group 2
 Project Title	Doraemon — Python Turtle Graphics
 <strong>Keep Learning. Keep Coding. Keep Creating!</strong>
 <br/><br/>
-🐢 Made with Python Turtle Graphics by 唐旭尧
+ Made with Python Turtle Graphics by 唐旭尧
 <br/><br/>
