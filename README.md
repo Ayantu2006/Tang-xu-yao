@@ -18,10 +18,6 @@ PROJECT PREVIEW
  Final Doraemon Artwork
 After executing main.py, a graphics window automatically opens and draws the complete Doraemon illustration.
 
-<p align="center">
-<img src="images/doraemon.png" alt="Doraemon Python Turtle Graphics Artwork" width="650"/>
-</p>
-
    PROJECT FEATURES
 
    Feature	📝 Description
@@ -37,10 +33,10 @@ After executing main.py, a graphics window automatically opens and draws the com
 The project uses the following programming technologies and libraries:
 
 
-Technology	📌 Application
+Technology	Application
  Python 3	Main programming language.
  Turtle Graphics	Drawing shapes, curves, and illustrations.
-🪟 Tkinter	Graphics window and GUI support.
+ Tkinter	Graphics window and GUI support.
 Pillow	Optional image conversion and processing.
  PROJECT STRUCTURE
 The project is organized into a simple and easy-to-understand directory structure.
@@ -86,7 +82,7 @@ The Turtle Graphics window will automatically open and begin drawing Doraemon.
 
 Sit back and watch Python bring this famous cartoon character to life!
 
-⚙️ DEBUGGING & CODE OPTIMIZATION
+ DEBUGGING & CODE OPTIMIZATION
 Several improvements can make the drawing program cleaner, faster, and easier to maintain.
 
 1. Optimize Drawing Speed
