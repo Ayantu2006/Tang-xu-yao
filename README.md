@@ -252,3 +252,7 @@ Major: Computer Science
 Group: Group 2
 
 Project: Doraemon — Python Turtle Graphics
+
+<p align="center">
+  <img src="./b96618a37396630e4cd4dfc5f717ed2a.jpg" alt="Doraemon Drawing" width="600">
+</p>
